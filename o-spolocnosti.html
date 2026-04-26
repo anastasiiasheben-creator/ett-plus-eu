@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Ett Plus EU</title>
+  <style>
+    p {
+      font-weight: 700;
+      margin: 0;
+    }
+
+    li {
+      list-style: none;
+    }
+
+    .container {
+      padding: 10px;
+      background-color: #F3E3D0;
+      display: flex;
+      gap: 10px;
+    }
+  </style>
+  
+  <!-- SEO -->
+  <meta name="description" content="Ett Plus EU - medzinárodná nákladná doprava">
+  <meta name="author" content="Ett Plus EU">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="./style.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="./image/logo.png" type="image/png">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="./index.html">
+                <img src="./image/logo.png" alt="Ett Plus EU logo">
+            </a>
+        </div>
+        <ul class="menu">
+            <li><a href="./index.html">Úvod</a></li>
+            <li><a href="./o-spolocnosti.html">O spoločnosti</a></li>
+            <li class="dropdown">
+                <a style="cursor: default;">Naše služby</a>
+                <ul class="dropdown-menu">
+                    <li><a href="./sluzby/medzinarodna-doprava.html">Medzinárodná doprava</a></li>
+                    <li><a href="./sluzby/vnutrostatna-doprava.html">Vnútroštátna doprava</a></li>
+                    <li><a href="./sluzby/servis.html">Servis</a></li>
+                </ul>
+            </li>
+            <li><a href="./vozidlovy-park.html">Vozidlový park</a></li>
+            <li><a href="./kontakty.html">Kontakty</a></li>
+        </ul>
+    </nav>
+
+    <main>
+    <!-- Hero sekcia -->
+    <section style="
+      position: relative;
+      width: 100%;
+      height: 500px;
+      background-color: #e8f4f6;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    ">
+      <!-- Text -->
+      <div style="
+        position: relative;
+        padding: 0 40px;
+        color: rgb(40, 85, 95);
+        font-family: 'Trebuchet MS', sans-serif;
+        z-index: 2;
+        flex: 1;
+      ">
+        <h2 style="font-size: 38px; margin-bottom: 15px; font-weight: 700; color: rgb(40, 85, 95); margin-left: 0;">
+          O spoločnosti
+        </h2>
+        <p style="font-size: 16px; line-height: 1.6; max-width: 500px; margin-bottom: 20px;">
+          <span style="white-space: nowrap;">Spoločnosť Ett Plus EU, s.r.o. sa zaoberá <a href="./sluzby/medzinarodna-doprava.html" style="color: rgb(40, 85, 95); text-decoration-color: #6cbacf; text-decoration-thickness: 2px;">medzinárodnou</a> a <a href="./sluzby/vnutrostatna-doprava.html" style="color: rgb(40, 85, 95); text-decoration-color: #6cbacf; text-decoration-thickness: 2px;">vnútroštátnou nákladnou dopravou</a>.</span> <br>
+          <span style="white-space: nowrap;">Poskytujeme spoľahlivé prepravné služby po celej Európe pomocou moderného vozidlového parku.</span><br>
+          <span style="white-space: nowrap;">Spoločnosť sídli v Bratislave a svoju činnosť prevádzkuje z Bánoviec nad Bebravou.</span><br>
+          <span style="white-space: nowrap;">Okrem dopravy ponúkame aj <a href="./sluzby/servis.html" style="color: rgb(40, 85, 95); text-decoration-color: #6cbacf; text-decoration-thickness: 2px;">servis osobných a nákladných vozidiel</a>.</span>
+        </p>
+        <div style="
+          border-left: 4px solid #6cbacf;
+          padding-left: 15px;
+          font-size: 16px;
+          font-weight: 600;
+          max-width: 500px;
+          margin-bottom: 25px;
+        ">
+          Rýchlosť, bezpečnosť a individuálny prístup ku každému zákazníkovi
+        </div>
+        <a href="./kontakty.html" style="
+          display: inline-block;
+          padding: 12px 24px;
+          background: rgba(40, 85, 95, 0.9);
+          color: white;
+          text-decoration: none;
+          font-size: 15px;
+          border-radius: 6px;
+          transition: 0.3s;
+        "
+        onmouseover="this.style.background='rgb(40, 85, 95)'"
+        onmouseout="this.style.background='rgba(40, 85, 95, 0.9)'">
+          Kontaktujte nás
+        </a>
+      </div>
+
+      <!-- Asymmetric boxes on the right -->
+    <div style="
+      position: relative;
+      width: 420px;
+      height: 620px;
+      flex-shrink: 0;
+    ">
+      <!-- Large box -->
+      <div style="
+        width: 340px;
+        height: 280px;
+        border-radius: 12px;
+        overflow: hidden;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+      ">
+        <img src="./image/truck.webp" alt="kamion" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+
+      <!-- Small box -->
+      <div style="
+        width: 300px;
+        height: 260px;
+        border-radius: 12px;
+        overflow: hidden;
+        position: absolute;
+        top: 292px;
+        right: 360px;
+      ">
+        <img src="./image/servis.webp" alt="servis" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+    </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer style="background-color: #d0eff3; padding: 20px 30px; font-family: 'Trebuchet MS', sans-serif; font-size: 13px; color: rgb(40, 85, 95);">
+      <div style="display: flex; justify-content: space-between;">
+        
+        <div>
+          <strong>Ett Plus EU, s.r.o.</strong><br>
+          Tomasikova 50/E, 83104 Bratislava - mestská časť Nové Mesto<br>
+          Trenčianska cesta 647, 95701 Bánovce nad Bebravou
+        </div>
+
+        <div>
+          Mob: +421 915 919 866<br>
+          Email: seben.michal@gmail.com
+        </div>
+
+        <div>
+          <a href="./sluzby/medzinarodna-doprava.html" class="footer-link">Medzinárodná doprava</a>
+          <a href="./sluzby/vnutrostatna-doprava.html" class="footer-link">Vnútroštátna doprava</a>
+          <a href="./sluzby/servis.html" class="footer-link">Servis</a>
+        </div>
+
+      </div>
+      <div style="text-align: center; margin-top: 15px; border-top: 1px solid rgb(40, 85, 95); padding-top: 10px;">
+        © 2026 Ett Plus EU, s.r.o. Všetky práva vyhradené, Created by A.Sheben.
+      </div>
+    </footer>
+</body>
+
+</html> 

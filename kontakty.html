@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Ett Plus EU</title>
+  <style>
+    p {
+      font-weight: 700;
+      margin: 0;
+    }
+
+    li {
+      list-style: none;
+    }
+
+  </style>
+  <!-- SEO -->
+  <meta name="description" content="Ett Plus EU - medzinárodná nákladná doprava">
+  <meta name="author" content="Ett Plus EU">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="./style.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="./image/logo.png" type="image/png">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="./index.html">
+                <img src="./image/logo.png" alt="Ett Plus EU logo">
+            </a>
+        </div>
+        <ul class="menu">
+            <li><a href="./index.html">Úvod</a></li>
+            <li><a href="./o-spolocnosti.html">O spoločnosti</a></li>
+            <li class="dropdown">
+                <a style="cursor: default;">Naše služby</a>
+                <ul class="dropdown-menu">
+                    <li><a href="./sluzby/medzinarodna-doprava.html">Medzinárodná doprava</a></li>
+                    <li><a href="./sluzby/vnutrostatna-doprava.html">Vnútroštátna doprava</a></li>
+                    <li><a href="./sluzby/servis.html">Servis</a></li>
+                </ul>
+            </li>
+            <li><a href="./vozidlovy-park.html">Vozidlový park</a></li>
+            <li><a href="./kontakty.html">Kontakty</a></li>
+        </ul>
+    </nav>
+    
+    <main style="background-color: #e8f4f6; padding-bottom: 30px; overflow: hidden;">
+    <h2 style="font-size: 38px; margin-bottom: 15px; font-weight: 700; color: rgb(40, 85, 95); margin-left: 30;">Kontakty</h2>
+
+    <div style="
+        display: grid; 
+        grid-template-columns: 1fr 1fr 1fr; 
+        margin-left: 30px; 
+        margin-right: 30px;
+        font-family: 'Trebuchet MS', sans-serif;
+        align-items: start;
+        gap: 30px;
+    ">
+
+    <!-- Kontakty -->
+    <div style="font-size: 16px;">
+        <p>Mob: <span style="font-size: 15px;">+421 915 919 866</span></p>
+        <br>
+        <p>Email: <span style="font-size: 15px;">seben.michal@gmail.com</span></p>
+        <br>
+        <p>Fakturačná adresa / sídlo spoločnosti:<br>
+            <span style="font-size: 15px;">
+                Ett plus EU s.r.o.<br>
+                Tomasikova 50/E, 83104 Bratislava - mestská časť Nové Mesto
+            </span>
+        </p>
+        <br>
+        <p>Korešpondenčná adresa / prevádzka spoločnosti:<br>
+            <span style="font-size: 15px;">
+                Trenčianska cesta 647, 95701 Bánovce nad Bebravou
+            </span>
+        </p>
+    </div>
+ 
+    <!-- Formulár -->
+    <div style = "margin-right: 20px;">
+        <h3 style="margin-top: 0;">Kontaktujte nás</h3>
+        <form action="./send.php" method="POST">
+            <div style="margin-bottom: 10px;">
+                <label>Meno:<br>
+                    <input type="text" name="meno" required style="padding: 6px; width: 100%;">
+                </label>
+            </div>
+            <div style="margin-bottom: 10px;">
+                <label>Email:<br>
+                    <input type="email" name="email" required style="padding: 6px; width: 100%;">
+                </label>
+            </div>
+            <div style="margin-bottom: 10px;">
+                <label>Správa:<br>
+                    <textarea name="sprava" rows="5" required style="padding: 6px; width: 100%;"></textarea>
+                </label>
+            </div>
+            <button type="submit" style="padding: 8px 20px; cursor: pointer;">Odoslať</button>
+        </form>
+    </div>
+
+    <!-- Mapa -->
+    <div>
+        <iframe
+            src="https://www.google.com/maps?q=Trenčianska+cesta+647,+957+01+Bánovce+nad+Bebravou&output=embed"
+            width="100%"
+            height="300"
+            style="border: none; border-radius: 10px; max-width: 100%;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+    </div>
+    </div>
+    </main>
+
+    <!-- Footer -->
+    <footer style="background-color: #d0eff3; padding: 20px 30px; font-family: 'Trebuchet MS', sans-serif; font-size: 13px; color: rgb(40, 85, 95);">
+      <div style="display: flex; justify-content: space-between;">
+        
+        <div>
+          <strong>Ett Plus EU, s.r.o.</strong><br>
+          Tomasikova 50/E, 83104 Bratislava - mestská časť Nové Mesto<br>
+          Trenčianska cesta 647, 95701 Bánovce nad Bebravou
+        </div>
+
+        <div>
+          Mob: +421 915 919 866<br>
+          Email: seben.michal@gmail.com
+        </div>
+
+        <div>
+          <a href="./sluzby/medzinarodna-doprava.html" class="footer-link">Medzinárodná doprava</a>
+          <a href="./sluzby/vnutrostatna-doprava.html" class="footer-link">Vnútroštátna doprava</a>
+          <a href="./sluzby/servis.html" class="footer-link">Servis</a>
+        </div>
+
+      </div>
+      <div style="text-align: center; margin-top: 15px; border-top: 1px solid rgb(40, 85, 95); padding-top: 10px;">
+        © 2026 Ett Plus EU, s.r.o. Všetky práva vyhradené, Created by A.Sheben.
+      </div>
+    </footer>
+
+</body>
+
+</html>
